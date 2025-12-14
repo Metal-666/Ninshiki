@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Ninshiki (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Ninshiki (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<UserControl x:Class="Ninshiki.Controls.WordSenseControl"
+			xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+			xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<Border Padding="5"
+			Margin="2"
+			CornerRadius="{ThemeResource ControlCornerRadius}"
+			Background="{StaticResource DarkAcrylicBrush}">
+		<StackPanel>
+			<StackPanel x:Name="PartsOfSpeechPanel"
+						Orientation="Horizontal" />
+			<TextBlock Padding="2"
+						Style="{StaticResource BodyTextBlockStyle}">
+				<Span>
+					<Run x:Name="IndexText"
+						Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+					<Run Text=" " />
+					<Run x:Name="SenseText" />
+				</Span>
+			</TextBlock>
+		</StackPanel>
+	</Border>
+</UserControl>

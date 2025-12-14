@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<UserControl x:Class="Ninshiki.Controls.WordControl"
+			xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+			xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<StackPanel x:Name="Root"
+				PointerEntered="Root_OnPointerEntered"
+				PointerExited="Root_OnPointerExited">
+		<StackPanel x:Name="GraphemePanel"
+					Orientation="Horizontal" />
+		<TextBlock x:Name="AltReadingText"
+					CharacterSpacing="50"
+					Padding="1 0" />
+	</StackPanel>
+</UserControl>
